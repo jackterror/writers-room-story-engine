@@ -104,6 +104,8 @@ Use `TEST-PROMPTS.md` to test:
 
 The repository root follows the [Agent Skills specification](https://agentskills.io/specification).
 
+To test a character foundation before installing locally, [run the Protagonist Engine and Story Spine workflow online](https://socialistic.ai/en/skill/writers-room-story-engine-f64eef?utm_source=github&utm_medium=readme&utm_campaign=20261204-character-design-tools&utm_content=hyperlink).
+
 Claude Code:
 
 ```
